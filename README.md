@@ -22,11 +22,6 @@ A theoretical and computational project exploring **Quantum Chromodynamics (QCD)
 
 [Interactive plot](https://www.wolframcloud.com/obj/alibavarchee/Published/3D_Vis_4D_MOB_Manifold.cdf.nb)
 
-========================
-
-![3D Visualization of 4D Möbius-like Manifold](https://github.com/AliBavarchee/Shahrood_Physics_Club/blob/main/4d-MM.gif)
-[4D_Manifold_Mobius_like.mp4](https://youtu.be/4E5-tyNO_Jo?si=wBfuMd9VyaZehrJh)
-========================
 
 
 
@@ -34,3 +29,9 @@ A theoretical and computational project exploring **Quantum Chromodynamics (QCD)
 ========================
 
 ![4D_Manifold_Mobius_like Manifold Visualization with Residuals](https://github.com/AliBavarchee/Shahrood_Physics_Club/blob/main/Manifold_Visualization_with_Residuals.png)
+
+========================
+
+![3D Visualization of 4D Möbius-like Manifold](https://github.com/AliBavarchee/Shahrood_Physics_Club/blob/main/4d-MM.gif)
+[4D_Manifold_Mobius_like.mp4](https://youtu.be/4E5-tyNO_Jo?si=wBfuMd9VyaZehrJh)
+========================
