@@ -29,7 +29,6 @@ A theoretical and computational project exploring **Quantum Chromodynamics (QCD)
 
 
 ========================
-========================
 
 ![4D_Manifold_Mobius_like Manifold Visualization with Residuals](https://github.com/AliBavarchee/Shahrood_Physics_Club/blob/main/Manifold_Visualization_with_Residuals.png)
 
