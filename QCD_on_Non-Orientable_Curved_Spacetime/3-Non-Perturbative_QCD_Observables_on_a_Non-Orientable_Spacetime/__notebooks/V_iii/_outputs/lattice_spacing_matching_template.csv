@@ -1,0 +1,7 @@
+topology,beta,Aphi,Nt,Nx,Ny,Nz,Ncfg,t0_over_a2,a_fm,observable,observable_mean,observable_error
+torus,5.6,0.0,8,8,8,8,,,,average_plaquette,,
+klein,5.6,0.0,8,8,8,8,,,,average_plaquette,,
+torus,5.8,0.0,8,8,8,8,,,,average_plaquette,,
+klein,5.8,0.0,8,8,8,8,,,,average_plaquette,,
+torus,6.0,0.0,8,8,8,8,,,,average_plaquette,,
+klein,6.0,0.0,8,8,8,8,,,,average_plaquette,,

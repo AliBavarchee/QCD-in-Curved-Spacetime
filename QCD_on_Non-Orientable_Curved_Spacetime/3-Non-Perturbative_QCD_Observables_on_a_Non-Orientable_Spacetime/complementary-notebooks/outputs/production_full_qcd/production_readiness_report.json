@@ -1,0 +1,68 @@
+{
+  "production_full_QCD_claim_allowed": false,
+  "n_errors": 24,
+  "errors": [
+    "missing evidence: euclidean_quotient_dirac_operator_constructed",
+    "missing evidence: euclidean_transition_cocycle_verified",
+    "missing evidence: operator_gauge_covariance_verified",
+    "missing evidence: operator_adjoint_or_determinant_identity_proved",
+    "missing evidence: sea_quark_determinant_in_sampling_measure",
+    "missing evidence: correct_flavour_content_and_mass_matrix_verified",
+    "missing evidence: algorithm_targets_declared_measure",
+    "missing evidence: detailed_balance_verified",
+    "missing evidence: reversibility_and_area_preservation_or_exact_correction_verified",
+    "missing evidence: fermion_force_and_solver_tolerances_validated",
+    "missing evidence: thermalization_and_tuning_documented",
+    "missing evidence: autocorrelation_and_blocking_analysis_passed",
+    "missing evidence: physical_quark_mass_tuning_verified",
+    "missing evidence: finite_volume_study_completed",
+    "missing evidence: configuration_archive_and_checksums_verified",
+    "missing evidence: transition_bundle_sector_defined",
+    "missing evidence: euclidean_fermion_transition_data_verified",
+    "determinant strategy is not declared",
+    "algorithm is not an approved declared strategy",
+    "algorithm trajectory diagnostics failed",
+    "independent-stream validation failed",
+    "scale-setting/LCP validation failed",
+    "observable provenance validation failed",
+    "artifact checksum verification failed"
+  ],
+  "reports": {
+    "algorithm_log": {
+      "passed": false,
+      "errors": [
+        "supply positive, solver/integrator-specific tolerances"
+      ]
+    },
+    "streams": {
+      "passed": false,
+      "errors": [
+        "stream registry is empty"
+      ]
+    },
+    "scale_setting": {
+      "passed": false,
+      "errors": [
+        "missing columns or no data: []"
+      ],
+      "warnings": []
+    },
+    "measurements": {
+      "passed": false,
+      "errors": [
+        "missing columns or empty archive: []"
+      ]
+    },
+    "checksums": {
+      "passed": false,
+      "errors": [
+        "missing checksum data: []"
+      ]
+    }
+  },
+  "determinant_strategy": "UNSET",
+  "algorithm": "UNSET",
+  "minimum_independent_streams": 4,
+  "minimum_lattice_spacings": 3,
+  "interpretation": "Production full-QCD claim blocked. At least one required evidence condition is missing."
+}

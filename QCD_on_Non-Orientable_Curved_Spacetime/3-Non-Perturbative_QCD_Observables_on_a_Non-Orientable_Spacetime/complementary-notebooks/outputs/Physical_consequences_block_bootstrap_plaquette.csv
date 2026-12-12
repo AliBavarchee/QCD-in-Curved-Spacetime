@@ -1,0 +1,5 @@
+ensemble,mean_plaquette,block_bootstrap_SEM,tau_int_measurements,n_eff,N_measurements,warning
+torus_flat,0.6640970269455254,0.009935928665334135,3.541918830484244,2.8233283930543434,20,short exploratory stream; autocorrelation and bootstrap estimates unstable
+klein_flat,0.6680314661996282,0.011214290417759199,4.037574086586893,2.476734738619585,20,short exploratory stream; autocorrelation and bootstrap estimates unstable
+torus_curved,0.6527225444015605,0.010197091729445378,3.7071191803720445,2.6975124115099005,20,short exploratory stream; autocorrelation and bootstrap estimates unstable
+klein_curved,0.6643455510562437,0.007891921739487516,3.9954561664828687,2.502843125620579,20,short exploratory stream; autocorrelation and bootstrap estimates unstable

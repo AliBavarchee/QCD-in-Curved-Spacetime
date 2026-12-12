@@ -1,0 +1,5 @@
+ensemble,N_Q,Q_mean_bare,Q_rms_bare,chi_bare_naive,status
+torus_flat,7,-0.037847861266550174,0.0417993797421692,1.3649907397109883e-05,unflowed coarse T4 diagnostic only
+klein_flat,0,,,,ordinary scalar Q deliberately not assigned on Klein
+torus_curved,7,0.018503539925827928,0.028021119635897117,6.134243325384836e-06,unflowed coarse T4 diagnostic only
+klein_curved,0,,,,ordinary scalar Q deliberately not assigned on Klein

@@ -1,0 +1,5 @@
+ensemble,observable,mean_plaquette,bootstrap_SEM,tau_int_measurements,effective_sample_size,N_measurements,block_length,N_blocks,status
+torus_flat,average_plaquette,0.6640970269455254,0.010052802444588515,3.541918830484244,2.8233283930543434,20,8,2,Exploratory pilot only
+klein_flat,average_plaquette,0.6680314661996282,0.011346201238269871,4.037574086586893,2.476734738619585,20,9,2,Exploratory pilot only
+torus_curved,average_plaquette,0.6527225444015605,0.010317037502806436,3.7071191803720445,2.6975124115099005,20,8,2,Exploratory pilot only
+klein_curved,average_plaquette,0.6643455510562437,0.007984752389781108,3.9954561664828687,2.502843125620579,20,8,2,Exploratory pilot only

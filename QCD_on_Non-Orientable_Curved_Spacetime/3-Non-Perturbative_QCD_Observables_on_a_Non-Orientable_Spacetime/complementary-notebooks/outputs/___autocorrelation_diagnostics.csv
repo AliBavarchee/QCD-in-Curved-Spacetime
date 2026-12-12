@@ -1,0 +1,17 @@
+ensemble,observable,n,tau_int_measurements,n_eff,sem_autocorr,status
+torus_flat,P,20,3.541918830484244,2.8233283930543434,0.011232193888941103,exploratory; tau estimate unstable for N<100
+torus_flat,S_over_6V,20,3.5419188304842435,2.823328393054344,0.06402350516696388,exploratory; tau estimate unstable for N<100
+torus_flat,P_tau,20,1.82593918446374,5.476633660686185,0.008553446425918543,exploratory; tau estimate unstable for N<100
+torus_flat,P_y_closed_b2,20,3.6107849785309645,2.7694808911242523,0.04111513350002407,exploratory; tau estimate unstable for N<100
+klein_flat,P,20,4.037574086586893,2.476734738619585,0.012867260853408162,exploratory; tau estimate unstable for N<100
+klein_flat,S_over_6V,20,4.037574086586895,2.476734738619584,0.07334338686442622,exploratory; tau estimate unstable for N<100
+klein_flat,P_tau,20,3.839163074760724,2.604734366649234,0.03095391197462378,exploratory; tau estimate unstable for N<100
+klein_flat,P_y_closed_b2,20,1.6306286594884294,6.132604098309703,0.015337344136059451,exploratory; tau estimate unstable for N<100
+torus_curved,P,20,3.7071191803720445,2.6975124115099005,0.013271187672354893,exploratory; tau estimate unstable for N<100
+torus_curved,S_over_6V,20,3.7014638743353396,2.7016338236708224,0.07573934381282542,exploratory; tau estimate unstable for N<100
+torus_curved,P_tau,20,3.9147049331538333,2.554470942448177,0.047167137269689165,exploratory; tau estimate unstable for N<100
+torus_curved,P_y_closed_b2,20,2.695297142685262,3.71016606726976,0.021537453027379867,exploratory; tau estimate unstable for N<100
+klein_curved,P,20,3.9954561664828687,2.502843125620579,0.01015171895296319,exploratory; tau estimate unstable for N<100
+klein_curved,S_over_6V,20,3.9856588120854974,2.508995493963894,0.05785740922491198,exploratory; tau estimate unstable for N<100
+klein_curved,P_tau,20,3.3917914181235926,2.9482945049528433,0.02764844392364941,exploratory; tau estimate unstable for N<100
+klein_curved,P_y_closed_b2,20,2.43615879600209,4.104822730115423,0.01944531010639242,exploratory; tau estimate unstable for N<100
