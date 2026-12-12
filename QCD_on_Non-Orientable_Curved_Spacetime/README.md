@@ -4,7 +4,7 @@
   <img src="QCD_Hana_in_Curved_Spacetime.png" width="333" alt="Curvy Hana">
 </p>
 
-<h1 align="center">QCDNOCST</h1>
+<h1 align="center">QCDoNOCST</h1>
 
 <p align="center">
   <strong>QCD on Non-Orientable Curved Spacetime</strong>
