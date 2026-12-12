@@ -42,4 +42,4 @@ The three sections form a connected investigation:
 
 ## Related repository
 
-This project is also related to the GitHub repository [QCD on Non-Orientable Curved Spacetime](https://gitlab.cern.ch/abavarch/qcd-on-non-orientable-curved-spacetime).
+This project is also related to the GitLab repository [QCD on Non-Orientable Curved Spacetime](https://gitlab.cern.ch/abavarch/qcd-on-non-orientable-curved-spacetime).
