@@ -16,7 +16,7 @@
 
 This repository develops a theoretical and computational study of **QCD on curved, non-orientable spacetimes**. It brings together the global topology and differential geometry of the spacetime, the construction of gauge and fermion bundles, the covariant QCD field theory and quantum states, and the study of non-perturbative observables.
 
-## Repository structure
+## Content
 
 1. **`QCD on Non-Orientable Curved Spacetime I`:**    
    - **QCD on a Curved, Non-Orientable Spacetime: Topology, Differential Geometry, and Gauge–Fermion Bundles.**
