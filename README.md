@@ -1,4 +1,9 @@
-# QCD in Curved Spacetime
+<p align="center">
+  <img src="QCD_Hana_in_Curved_Spacetime.png" width="333" alt="Curvy Hana">
+</p>
+
+<h1 align="center">QCD in Curved Spacetime</h1>
+
 
 A theoretical and computational project exploring **Quantum Chromodynamics (QCD) in curved spacetime**, with particular emphasis on Yang–Mills gauge theory, and the mathematical structure of four-dimensional manifolds.
 
