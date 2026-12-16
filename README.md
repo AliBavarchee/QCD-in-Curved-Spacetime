@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="QCD_Hana_in_Curved_Spacetime.png" width="333" alt="Curvy Hana">
+  <img src="QCD_on_Non-Orientable_Curved_Spacetime/QCD_Hana_in_Curved_Spacetime.png" width="333" alt="Curvy Hana">
 </p>
 
 <h1 align="center">QCD in Curved Spacetime</h1>
