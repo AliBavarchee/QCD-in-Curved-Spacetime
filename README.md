@@ -20,6 +20,7 @@ A theoretical and computational project exploring **Quantum Chromodynamics (QCD)
 - **Jupyter notebooks:** Symbolic calculations and investigations of QCD and YM theory in curved spacetime.
 - **Visualizations:** Graphical representations of four-dimensional non-orientable manifolds.
 - **Research material:** Mathematical documents and supporting computational resources.
+- [***QCD on Non-Orientable Curved Spacetime***](https://github.com/AliBavarchee/QCD-in-Curved-Spacetime/tree/main/QCD_on_Non-Orientable_Curved_Spacetime)
 
 
 
