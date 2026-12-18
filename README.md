@@ -32,6 +32,9 @@ This repository develops a theoretical and computational study of **QCD on curve
    - **complementary-notebooks** 
    - **__notebooks**
 
+- QCD_Hana_in_Curved_Spacetime.png
+- README.md
+
 
 ## Research vision
 
