@@ -18,19 +18,20 @@ This repository develops a theoretical and computational study of **QCD on curve
 
 ## Repository structure
 
-1. **`QCD on Non-Orientable Curved Spacetime I`:**    
+/QCD_on_Non-Orientable_Curved_Spacetime:
+  1. **`QCD on Non-Orientable Curved Spacetime I`:**    
    - **QCD on a Curved, Non-Orientable Spacetime: Topology, Differential Geometry, and Gauge–Fermion Bundles.**
    - **QCD_NonOrientable_on_a_Curved_SpaceTime.ipynb**
    - **__notebooks**
 
-2. **`QCD on Non-Orientable Curved Spacetime II`: QCD Action and Hadamard States on a Non-Orientable Spacetime.**  
+  2. **`QCD on Non-Orientable Curved Spacetime II`: QCD Action and Hadamard States on a Non-Orientable Spacetime.**  
    - `QCD_Action_E_o_M_and_QFT.ipynb` — Julia notebook. 
 
-
-3. **`QCD on Non-Orientable Curved Spacetime III`: Non-Perturbative QCD Observables on a Non-Orientable Spacetime.**  
+  3. **`QCD on Non-Orientable Curved Spacetime III`: Non-Perturbative QCD Observables on a Non-Orientable Spacetime.**  
    - `Non-Perturbative_QCD_Observables_on_a_NOC_ST.ipynb` — Python notebook.  
    - **complementary-notebooks** 
    - **__notebooks**
+
 
 ## Research vision
 
