@@ -19,7 +19,7 @@ This repository develops a theoretical and computational study of **QCD on curve
 ## Repository structure
 /.
 
-QCD_Hana_in_Curved_Spacetime.png
+QCD_Hana_in_Curved_Spacetime.png <img src="QCD_Hana_in_Curved_Spacetime.png" width="120" alt="Curvy Hana">
 
 README.md
 
