@@ -18,8 +18,12 @@ This repository develops a theoretical and computational study of **QCD on curve
 
 ## Repository structure
 /.
+
 QCD_Hana_in_Curved_Spacetime.png
+
 README.md
+
+
 /QCD_on_Non-Orientable_Curved_Spacetime:
   1. **`QCD on Non-Orientable Curved Spacetime I`:**    
    - **QCD on a Curved, Non-Orientable Spacetime: Topology, Differential Geometry, and Gauge–Fermion Bundles.**
